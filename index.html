@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawfect - Because They're Family</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">
+                        <i class="fas fa-truck"></i>
+                        Free Delivery on First Order
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="top-bar-link">Become a Sitter</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo -->
+                    <a class="navbar-brand" href="#">
+                        <i class="fas fa-paw brand-icon"></i>
+                        <span class="brand-text">Pawfect</span>
+                    </a>
+                    
+                    <!-- Mobile toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    
+                    <!-- Navigation -->
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#food">Food</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#treats">Treats</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#sitting">Sitting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#blog">Blog</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Because They're Family</h1>
+                        <p class="hero-subtitle">Premium pet food delivery and trusted pet sitting services for your beloved companions.</p>
+                        <div class="hero-buttons">
+                            <a href="#products" class="btn btn-primary btn-lg me-3">Shop Now</a>
+                            <a href="#sitting" class="btn btn-outline-primary btn-lg">Find a Sitter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Happy Golden Retriever" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Selector -->
+    <section class="product-selector" id="products">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Choose Your Pet</h2>
+                    <p class="section-subtitle">Select your pet type to see personalized recommendations</p>
+                    <div class="pet-selector-buttons">
+                        <button class="btn btn-pet-selector active" data-pet="all">
+                            <i class="fas fa-paw"></i>
+                            All Pets
+                        </button>
+                        <button class="btn btn-pet-selector" data-pet="dog">
+                            <i class="fas fa-dog"></i>
+                            Dogs
+                        </button>
+                        <button class="btn btn-pet-selector" data-pet="cat">
+                            <i class="fas fa-cat"></i>
+                            Cats
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="popular-products">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Popular Products</h2>
+                    <p class="section-subtitle">Best-selling food and treats for your furry friends</p>
+                </div>
+            </div>
+            
+            <div class="row" id="products-grid">
+                <!-- Dog Products -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="dog">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Dog Food" class="img-fluid">
+                            <div class="product-badge">Best Seller</div>
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Premium Dog Food</h5>
+                            <p class="product-description">Nutritious, grain-free formula for all dog breeds</p>
+                            <div class="product-price">$24.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="dog">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dog Treats" class="img-fluid">
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Natural Dog Treats</h5>
+                            <p class="product-description">All-natural training treats made with real meat</p>
+                            <div class="product-price">$12.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="dog">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dog Toy" class="img-fluid">
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Interactive Dog Toy</h5>
+                            <p class="product-description">Durable puzzle toy to keep your dog entertained</p>
+                            <div class="product-price">$18.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Products -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="cat">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1548681528-6a5c45b66b42?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Cat Food" class="img-fluid">
+                            <div class="product-badge">Best Seller</div>
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Premium Cat Food</h5>
+                            <p class="product-description">High-protein formula for healthy cats</p>
+                            <div class="product-price">$19.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="cat">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cat Treats" class="img-fluid">
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Gourmet Cat Treats</h5>
+                            <p class="product-description">Delicious salmon-flavored treats your cat will love</p>
+                            <div class="product-price">$8.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-pet="cat">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cat Scratching Post" class="img-fluid">
+                        </div>
+                        <div class="product-content">
+                            <h5 class="product-title">Cat Scratching Post</h5>
+                            <p class="product-description">Multi-level scratching post with toys</p>
+                            <div class="product-price">$34.99</div>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Sitting Works -->
+    <section class="how-sitting-works" id="sitting">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">How Pet Sitting Works</h2>
+                    <p class="section-subtitle">Simple steps to find the perfect sitter for your pet</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card text-center">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h5 class="step-title">Search & Browse</h5>
+                        <p class="step-description">Find verified pet sitters in your area with detailed profiles and reviews.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card text-center">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h5 class="step-title">Book & Schedule</h5>
+                        <p class="step-description">Choose your preferred dates and times. Meet and greet available.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card text-center">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h5 class="step-title">Relax & Enjoy</h5>
+                        <p class="step-description">Your pet gets personalized care while you're away. Updates included.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="step-card text-center">
+                        <div class="step-number">4</div>
+                        <div class="step-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h5 class="step-title">Rate & Review</h5>
+                        <p class="step-description">Share your experience to help other pet parents make the best choice.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">What Pet Parents Say</h2>
+                    <p class="section-subtitle">Real stories from happy customers and their beloved pets</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Pawfect has been a lifesaver! The food delivery is always on time and my dog Max absolutely loves the premium treats. The sitters are amazing too!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson" class="author-photo">
+                            <div class="author-info">
+                                <h6 class="author-name">Sarah Johnson</h6>
+                                <p class="author-pet">Mom to Max (Golden Retriever)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"I was so nervous about leaving Luna with a sitter, but Pawfect made it easy. The sitter sent daily photos and Luna was so happy when I returned!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Mike Chen" class="author-photo">
+                            <div class="author-info">
+                                <h6 class="author-name">Mike Chen</h6>
+                                <p class="author-pet">Dad to Luna (Border Collie)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The cat food selection is incredible! Whiskers is picky but he loves everything from Pawfect. The delivery service is so convenient."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Emily Rodriguez" class="author-photo">
+                            <div class="author-info">
+                                <h6 class="author-name">Emily Rodriguez</h6>
+                                <p class="author-pet">Mom to Whiskers (Persian Cat)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-brand">
+                        <i class="fas fa-paw brand-icon"></i>
+                        <span class="brand-text">Pawfect</span>
+                    </div>
+                    <p class="footer-description">Your trusted partner in pet care. Premium food delivery and professional pet sitting services.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="footer-title">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#food">Food</a></li>
+                        <li><a href="#treats">Treats</a></li>
+                        <li><a href="#sitting">Pet Sitting</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="footer-title">Support</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h6 class="footer-title">Contact Info</h6>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (555) 123-PAWS</p>
+                        <p><i class="fas fa-envelope"></i> hello@pawfect.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Pet Street, Animal City, AC 12345</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">© 2025 Pawfect. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
